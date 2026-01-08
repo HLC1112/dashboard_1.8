@@ -1,0 +1,31 @@
+{
+  "hash": "c8702316",
+  "configHash": "d8aa2592",
+  "lockfileHash": "703c109a",
+  "browserHash": "1fe3a21a",
+  "optimized": {
+    "element-plus": {
+      "src": "../../../../../node_modules/element-plus/es/index.mjs",
+      "file": "element-plus.js",
+      "fileHash": "8fa50293",
+      "needsInterop": false
+    },
+    "echarts": {
+      "src": "../../../../../node_modules/echarts/index.js",
+      "file": "echarts.js",
+      "fileHash": "e293006b",
+      "needsInterop": false
+    },
+    "mitt": {
+      "src": "../../../../../node_modules/mitt/dist/mitt.mjs",
+      "file": "mitt.js",
+      "fileHash": "fd7d25d1",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-MNTBHR2J": {
+      "file": "chunk-MNTBHR2J.js"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+
+.animated-image[data-v-1d63ab4e] {
+  animation: brightness-pulse-1d63ab4e 3s infinite ease-in-out;
+}
+@keyframes brightness-pulse-1d63ab4e {
+0% {
+    filter: brightness(0.3);
+}
+50% {
+    filter: brightness(0.5);
+}
+100% {
+    filter: brightness(0.3);
+}
+}
+
+
+.page-container[data-v-64473006] {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content-wrapper[data-v-64473006] {
+  position: relative;
+  width: 394px;
+  height: 854px;
+  overflow: hidden;
+}
+.loading-text[data-v-64473006] {
+  position: absolute;
+  top: 515px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+  z-index: 3;
+}

@@ -1,0 +1,109 @@
+
+.p-1-c-5-container[data-v-55745153] {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ border-radius: 50%;
+ transition: opacity 0.3s;
+ overflow: hidden;
+}
+.p-1-c-5-disabled[data-v-55745153] {
+ opacity: 0.5;
+ cursor: not-allowed;
+}
+
+
+.p-1-c-6-container[data-v-e75d4552] {
+  /* This container is for positioning only */
+  pointer-events: none; /* Ensure it doesn't block clicks on elements underneath */
+}
+.chat-hint-badge[data-v-e75d4552] {
+  /* The badge component itself takes up the full space of the container */
+  width: 100%;
+  height: 100%;
+}
+.chat-hint-badge[data-v-e75d4552] .el-badge__content {
+  /* Apply the specific styles from the UI yaml to the badge's content element */
+  width: 10px;
+  height: 10px;
+  background-color: rgba(251, 95, 202, 1);
+  box-shadow: 0px 0px 10px 0px rgba(251, 95, 202, 1);
+  border: 2px solid rgba(255, 255, 255, 1);
+  /* Override default positioning to be centered */
+  top: 0;
+  right: 0;
+  transform: none;
+}
+
+
+.p-1-c-4-container[data-v-4095fcc2] {
+  position: absolute;
+}
+
+
+.sweet-travel-button[data-v-915a9954] {
+  transition: box-shadow 0.3s ease-in-out;
+}
+.sweet-travel-button[data-v-915a9954]:hover {
+  box-shadow: 0px 0px 15px 0px rgba(251, 95, 202, 0.8);
+}
+
+
+.carousel-image[data-v-1dfbfce5] {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.el-carousel[data-v-1dfbfce5] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+.el-carousel__container[data-v-1dfbfce5] {
+  height: 100%;
+}
+
+
+.page-container[data-v-7b2ad1d7] {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content-wrapper[data-v-7b2ad1d7] {
+  position: relative;
+  width: 440px;
+  height: 956px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+.element-P_1_E_6[data-v-7b2ad1d7] {
+  position: absolute;
+  left: 25px;
+  top: 80px;
+  width: 30px;
+  height: 30px;
+  z-index: 4;
+}
+.element-P_1_E_22[data-v-7b2ad1d7] {
+  position: absolute;
+  left: 0px;
+  top: 626px;
+  width: 440px;
+  height: 330px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%);
+  z-index: 3;
+}
+.element-P_1_E_23[data-v-7b2ad1d7] {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 440px;
+  height: 330px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);
+  z-index: 3;
+}
